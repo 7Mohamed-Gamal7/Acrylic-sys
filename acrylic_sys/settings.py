@@ -103,15 +103,8 @@ WSGI_APPLICATION = 'acrylic_sys.wsgi.application'
 
 DATABASES = {
     'default': {
-        # 'ENGINE': 'sql_server.pyodbc',
-        'ENGINE': 'mssql',
-        'NAME': 'AcrylicSysDB',
-        'HOST': 'DESKTOP-H361157',
-        'PORT': '1433',
-        'OPTIONS': {
-            'driver': 'ODBC Driver 17 for SQL Server',
-            'Trusted_Connection': 'yes',
-        },
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
     }
 }
 
